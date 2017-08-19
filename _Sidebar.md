@@ -1,2 +1,1 @@
-
-Slide Bar
+How it looks - Slide Bar
